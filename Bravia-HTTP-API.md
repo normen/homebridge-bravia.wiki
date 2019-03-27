@@ -15,3 +15,29 @@
 `http://192.168.2.103/sony/system`
 
 `{"results":[["getCurrentTime",[],["string"],"1.0"],["getDeviceMode",["{\"value\":\"string\"}"],["{\"isOn\":\"bool\"}"],"1.0"],["getInterfaceInformation",[],["{\"productCategory\":\"string\", \"productName\":\"string\", \"modelName\":\"string\", \"serverName\":\"string\", \"interfaceVersion\":\"string\"}"],"1.0"],["getLEDIndicatorStatus",[],["{\"mode\":\"string\", \"status\":\"string\"}"],"1.0"],["getNetworkSettings",["{\"netif\":\"string\"}"],["{\"netif\":\"string\", \"hwAddr\":\"string\", \"ipAddrV4\":\"string\", \"ipAddrV6\":\"string\", \"netmask\":\"string\", \"gateway\":\"string\", \"dns\":\"string*\"}*"],"1.0"],["getPowerSavingMode",[],["{\"mode\":\"string\"}"],"1.0"],["getPowerStatus",[],["{\"status\":\"string\"}"],"1.0"],["getRemoteControllerInfo",[],["{\"bundled\":\"bool\", \"type\":\"string\"}","{\"name\":\"string\", \"value\":\"string\"}*"],"1.0"],["getRemoteDeviceSettings",["{\"target\":\"string\"}"],["{\"target\":\"string\", \"currentValue\":\"string\", \"deviceUIInfo\":\"string\", \"title\":\"string\", \"titleTextID\":\"string\", \"type\":\"string\", \"isAvailable\":\"bool\", \"candidate\":\"RemoteDeviceSettingsCandidate[]\"}*"],"1.0"],["getSystemInformation",[],["{\"product\":\"string\", \"region\":\"string\", \"language\":\"string\", \"model\":\"string\", \"serial\":\"string\", \"macAddr\":\"string\", \"name\":\"string\", \"generation\":\"string\", \"area\":\"string\", \"cid\":\"string\"}"],"1.0"],["getSystemSupportedFunction",[],["{\"option\":\"string\", \"value\":\"string\"}*"],"1.0"],["getWolMode",[],["{\"enabled\":\"bool\"}"],"1.0"],["requestReboot",[],[],"1.0"],["setDeviceMode",["{\"value\":\"string\", \"isOn\":\"bool\"}"],[],"1.0"],["setLanguage",["{\"language\":\"string\"}"],[],"1.0"],["setPowerSavingMode",["{\"mode\":\"string\"}"],[],"1.0"],["setPowerStatus",["{\"status\":\"bool\"}"],[],"1.0"],["setWolMode",["{\"enabled\":\"bool\"}"],[],"1.0"],["getMethodTypes",["string"],["string","string*","string*","string"],"1.0"],["getVersions",[],["string*"],"1.0"]],"id":1}`
+
+
+`  //["getSourceList",["{\"scheme\":\"string\"}"]`
+  `//var post_data = '{"id":13,"method":"getSchemeList","version":"1.0","params":[]}';`
+  `//{ scheme: 'tv' },`
+  `//{ scheme: 'extInput' },`
+  `//{ scheme: 'fav' },`
+  `//{ scheme: 'usb' }`
+
+  `//var post_data = '{"id":13,"method":"getSourceList","version":"1.0","params":[{"scheme":"extInput"}]}';`
+
+  `//{ source: 'extInput:hdmi' },`
+  `//{ source: 'extInput:scart' },`
+  `//{ source: 'extInput:component' },`
+  `//{ source: 'extInput:cec' },`
+  `//{ source: 'extInput:widi' },`
+  `//{ source: 'fav:tv?id=1' },`
+  `//{ source: 'fav:tv?id=2' },`
+  `//{ source: 'fav:tv?id=3' },`
+  `//{ source: 'fav:tv?id=4' }`
+
+  `//{ uri: 'extInput:hdmi?port=1', title: 'HDMI 1/MHL', index: 0 },`
+  `//{ uri: 'extInput:hdmi?port=2', title: 'HDMI 2', index: 1 },`
+  `//{ uri: 'extInput:hdmi?port=3', title: 'HDMI 3', index: 2 },`
+  `//{ uri: 'extInput:hdmi?port=4', title: 'HDMI 4/ARC', index: 3 } ]`
+
